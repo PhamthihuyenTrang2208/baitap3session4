@@ -1,0 +1,17 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+input[type="text"] {
+    width:300px;
+}
+button{ background-color: green;
+color:white;
+border:none;
+padding-left: 145px;
+padding-right:145px;
+}
+div{ 
+    margin-left: 20px;
+}
